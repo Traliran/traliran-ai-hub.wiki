@@ -37,14 +37,58 @@ Open http://localhost:8080 in your browser.
 
 ---
 
-## Option B: Caddy (Recommended for clean web servers)
+### Option B: Caddy (Recommended for clean web servers)
 
 ```
 caddy file-server --listen :8080
 ```
 
-## Option C: Node/NPX (If you already have Node installed)
+### Option C: Node/NPX (If you already have Node installed)
 
 ```
 npx servor . 8080
 ```
+---
+
+## 3. Self-Hosting / Deployment
+
+You can host Traliran AI Hub on any static hosting platform for free.
+
+### GitHub Pages (Fork Deployment)
+
+Fork the [traliran-ai-hub](https://www.google.com/url?sa=E&source=gmail&q=https://github.com/traliran/traliran-ai-hub) repository to your GitHub account.
+
+Go to Settings -> Pages in your fork.
+
+Under Source, select Deploy from a branch.
+
+Choose the main branch and / (root) folder, then click Save.
+
+Your instance will be live at `https://<your-username>.github.io/traliran-ai-hub/`.
+
+### Nginx / Web Server
+
+Simply point your document root to the cloned repository directory:
+
+```
+server {
+    listen 80;
+    server_name ai.yourdomain.com;
+    root /var/www/traliran-ai-hub;
+    index index.html;
+
+    location / {
+        try_files $uri$uri/ =404;
+    }
+}
+```
+
+# ⚠️ Important Note on HTTPS and Local LLMs (Mixed Content)
+
+If you are accessing Traliran AI Hub via an HTTPS URL (like the official GitHub Pages deployment) and try to connect to a local HTTP endpoint (e.g., `http://localhost:11434` for Ollama or `http://127.0.0.1:8080` for llama.cpp), modern browsers will block the requests due to Mixed Content restrictions.
+
+Solutions:
+
+Run your local static instance over `http://localhost:8080` (Browsers allow HTTP-to-HTTP local calls).
+
+Or set up a reverse proxy with local TLS certificates for your local LLM service.
