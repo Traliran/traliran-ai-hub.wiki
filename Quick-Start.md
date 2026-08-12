@@ -30,3 +30,21 @@ Clone the repository and run Python's built-in HTTP server:
 git clone https://github.com/traliran/traliran-ai-hub.git
 cd traliran-ai-hub
 python3 -m http.server 8080
+
+```
+
+Open http://localhost:8080 in your browser.
+
+---
+
+## Option B: Caddy (Recommended for clean web servers)
+
+```
+caddy file-server --listen :8080
+```
+
+## Option C: Node/NPX (If you already have Node installed)
+
+```
+npx servor . 8080
+```
