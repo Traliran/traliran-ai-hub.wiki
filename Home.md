@@ -22,7 +22,6 @@ Welcome to the official documentation for **Traliran AI Hub**!
    * **Local Systems:** Ollama, llama.cpp (configuring CORS, endpoints, and local options).
 3. **[PocketBase Integration](PocketBase-Integration)** — Setting up a lightweight PocketBase backend to synchronize chats, prompts, and settings across devices.
 4. **[Troubleshooting & FAQ](Troubleshooting)** — Fixing CORS blockages, Mixed Content errors ("Failed to fetch"), and key handling issues.
-5. **[Providers & API Setup](Providers-Setup)** — How to get a api keys.
 ---
 
 ### 🔗 External Links
