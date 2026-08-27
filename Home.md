@@ -22,7 +22,8 @@ Welcome to the official documentation for **Traliran AI Hub**!
    * **Local Systems:** Ollama, llama.cpp (configuring CORS, endpoints, and local options).
 3. **[PocketBase Integration](PocketBase-Integration)** — Setting up a lightweight PocketBase backend to synchronize chats, prompts, and settings across devices.
 4. **[Troubleshooting & FAQ](Troubleshooting)** — Fixing CORS blockages, Mixed Content errors ("Failed to fetch"), and key handling issues.
-5. **[🛠️ Custom Builds, B2B Deployments & Integrations](Custom-Builds-and-B2B)** - 
+5. **[🛠️ Custom Builds, B2B Deployments & Integrations](Custom-Builds-and-B2B)** 
+6. **[MCP](MCP)** - Connect remote MCP servers over Streamable HTTP and expose their tools to the AI as function-calling tools — just like an IDE agent. The model decides when to call a tool, the hub proxies the call, feeds the result back, and repeats. Works with any Streamable HTTP MCP endpoint; configure servers in the 🧩 MCP Servers modal.
 ---
 
 ### 🔗 External Links
