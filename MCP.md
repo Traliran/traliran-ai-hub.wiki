@@ -309,3 +309,7 @@ fine in chat.
   decision is still up to the model.
 - **Local server unreachable.** Add CORS, and if needed run it through
   `mcp-remote` (SSE → Streamable HTTP).
+
+---
+
+> **Note:** Since the project is actively evolving, specific line numbers mentioned in this documentation might slightly drift over time. However, they will still point you to the exact vicinity of the relevant code!
