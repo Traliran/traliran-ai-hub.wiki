@@ -50,27 +50,27 @@ npx servor . 8080
 ```
 ---
 
-## 3. Self-Hosting / Deployment
+### 3. Self-Hosting / Deployment
 
 You can host Traliran AI Hub on any static hosting platform for free.
 
-### GitHub Pages (Fork Deployment)
+#### GitHub Pages (Fork Deployment)
 
-Fork the [traliran-ai-hub](https://www.google.com/url?sa=E&source=gmail&q=https://github.com/traliran/traliran-ai-hub) repository to your GitHub account.
+Fork the [traliran-ai-hub](https://github.com/traliran/traliran-ai-hub) repository to your GitHub account.
 
-Go to Settings -> Pages in your fork.
+Go to **Settings -> Pages** in your fork.
 
-Under Source, select Deploy from a branch.
+Under **Source**, select **Deploy from a branch**.
 
-Choose the main branch and / (root) folder, then click Save.
+Choose the `main` branch and `/ (root)` folder, then click **Save**.
 
-Your instance will be live at `https://<your-username>.github.io/traliran-ai-hub/`.
+Your instance will be live at `https://traliran.github.io/traliran-ai-hub/`.
 
-### Nginx / Web Server
+#### Nginx / Web Server
 
 Simply point your document root to the cloned repository directory:
 
-```
+```nginx
 server {
     listen 80;
     server_name ai.yourdomain.com;
@@ -81,9 +81,13 @@ server {
         try_files $uri$uri/ =404;
     }
 }
+    location / {
+        try_files $uri$uri/ =404;
+    }
+}
 ```
 
-## 3. Run via Docker (Self-Hosted)
+## 4. Run via Docker (Self-Hosted)
 
 If you want to run this app locally using Docker, you can build and run it yourself:
 
