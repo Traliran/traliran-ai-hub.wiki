@@ -83,6 +83,27 @@ server {
 }
 ```
 
+## 3. Run via Docker (Self-Hosted)
+
+If you want to run this app locally using Docker, you can build and run it yourself:
+
+1. Clone the repository:
+```
+   git clone https://github.com/traliran/traliran-ai-hub.git
+   cd traliran-ai-hub
+```
+2. Build the Docker image:
+```
+docker build -t traliran-ai-hub .
+```
+3. Run the container:
+```
+docker run -d -p 8080:80 traliran-ai-hub
+```
+Open http://localhost:8080 in your browser.
+
+---
+
 # ⚠️ Important Note on HTTPS and Local LLMs (Mixed Content)
 
 If you are accessing Traliran AI Hub via an HTTPS URL (like the official GitHub Pages deployment) and try to connect to a local HTTP endpoint (e.g., `http://localhost:11434` for Ollama or `http://127.0.0.1:8080` for llama.cpp), modern browsers will block the requests due to Mixed Content restrictions.
