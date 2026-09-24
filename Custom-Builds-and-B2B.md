@@ -11,7 +11,6 @@ If you are a team, agency, or Web3 project that needs a ready-to-use, zero-serve
 ### 1. Branded Workspace ($150 – $300)
 * **Custom UI Branding:** Your company logo, color palette, and custom styling.
 * **Team Prompt Library:** Pre-configured system prompts and templates tailored for your team's everyday tasks.
-* **Turn-Key Deployment:** Deployed to your custom domain or local infrastructure in 24–48 hours.
 
 ### 2. Self-Hosted Hub + Python/SQLite Sync ($300 – $700)
 * Everything in **Branded Workspace**.
