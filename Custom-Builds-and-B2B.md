@@ -13,7 +13,7 @@ If you are a team, agency, or Web3 project that needs a ready-to-use, zero-serve
 * **Team Prompt Library:** Pre-configured system prompts and templates tailored for your team's everyday tasks.
 * **Turn-Key Deployment:** Deployed to your custom domain or local infrastructure in 24–48 hours.
 
-### 2. Self-Hosted Hub + Python/SQLite Sync ($300 – $500)
+### 2. Self-Hosted Hub + Python/SQLite Sync ($300 – $700)
 * Everything in **Branded Workspace**.
 * **Lightweight Local Backend:** Fast Python + SQLite micro-service for optional internal history and prompt synchronization between team members without third-party SaaS dependency.
 
