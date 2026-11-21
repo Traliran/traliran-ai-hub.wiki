@@ -24,6 +24,7 @@ Welcome to the official documentation for **Traliran AI Hub**!
 4. **[Troubleshooting & FAQ](Troubleshooting)** — Fixing CORS blockages, Mixed Content errors ("Failed to fetch"), and key handling issues.
 5. **[🛠️ Custom Builds, B2B Deployments & Integrations](Custom-Builds-and-B2B)** 
 6. **[MCP](MCP)** - Connect remote MCP servers over Streamable HTTP and expose their tools to the AI as function-calling tools — just like an IDE agent. The model decides when to call a tool, the hub proxies the call, feeds the result back, and repeats. Works with any Streamable HTTP MCP endpoint; configure servers in the 🧩 MCP Servers modal.
+7. **[Contributing and AI Policy](https://github.com/Traliran/traliran-ai-hub/wiki/Contributing-and-AI-Policy)** - Contributing and AI Policy.
 ---
 
 ### 🔗 External Links
